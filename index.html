@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dream Homes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+  <nav class="navbar">
+    <h1 class="logo">DreamHomes</h1>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Properties</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="menu" onclick="toggleMenu()">☰</div>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h2>Find Your Dream Home</h2>
+  <p>Buy, Rent & Sell Properties Easily</p>
+  <button>Explore Now</button>
+</section>
+
+<!-- Properties Section -->
+<section class="properties">
+  <h2>Featured Properties</h2>
+
+  <div class="property-container">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994" alt="">
+      <h3>Luxury Villa</h3>
+      <p>$500,000 - 5 Beds</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1572120360610-d971b9d7767c" alt="">
+      <h3>Modern House</h3>
+      <p>$300,000 - 3 Beds</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="">
+      <h3>Apartment</h3>
+      <p>$150,000 - 2 Beds</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact">
+  <h2>Contact Us</h2>
+  <form onsubmit="return handleSubmit()">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 DreamHomes | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
